@@ -33,14 +33,14 @@ owner|string|All tamable animals that have a owner
 ## Recipes
 The animal scanner comes in 3 tiers: basic, enhanced and advanced:
 
-**Basic:** scans animals in a 1 block radius above
+**Basic:** Scans all animals in a 1 blocks radius above
 
 ![Animal Scanner Basic Recipe](https://github.com/cabralRodrigo/IntegrationPlus/blob/master/wiki/blocks/animal_scanner_basic_recipe.png)
 
-**Enhanced:** scans animals in a 2 blocks radius above
+**Enhanced:** Scans all animals in a 2 blocks radius above
 
 ![Animal Scanner Basic Recipe](https://github.com/cabralRodrigo/IntegrationPlus/blob/master/wiki/blocks/animal_scanner_enhanced_recipe.png)
 
-**Advanced:** scans animals in a 3 blocks radius above
+**Advanced:** Scans all animals in a 3 blocks radius above
 
 ![Animal Scanner Basic Recipe](https://github.com/cabralRodrigo/IntegrationPlus/blob/master/wiki/blocks/animal_scanner_advanced_recipe.png)
