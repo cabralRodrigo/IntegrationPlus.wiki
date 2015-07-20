@@ -14,20 +14,20 @@ getScannerRadius  | Gets the range of the scanner (in block radius)           | 
 
 The table returned by the method **getAnimalsInRange** contains the following information:
 
-Property|Type|Available
---------|----|---------
-id|string|All animals
-type|string|All animals
-health|number|All animals
-maxHealth|number|All animals
-isChild|boolean|All animals
-nameTag|string|All animals (if the animal has a custom name)
-color|string|Sheep
-jump|number|Horse
-speed|number|Horse
-horseType|string|Horse
-isTamed|boolean|All tamable animals
-owner|string|All tamable animals that have a owner
+Property  | Type    | Animals
+--------- | ------- | ---------
+id        | string  | All animals
+type      | string  | All animals
+health    | number  | All animals
+maxHealth | number  | All animals
+isChild   | boolean | All animals
+nameTag   | string  | All animals (if the animal has a custom name)
+color     | string  | Sheep
+jump      | number  | Horse
+speed     | number  | Horse
+horseType | string  | Horse
+isTamed   | boolean | All tamable animals
+owner     | string  | All tamable animals that have a owner
 
 
 ## Recipes
